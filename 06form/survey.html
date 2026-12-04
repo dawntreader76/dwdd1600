@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Kaden Callahan">
+    <meta name="description" content="Complete the PC Paradise hardware survey">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="pcparadise.css">
+    <title>PC Paradise: Hardware Survey</title>
+</head>
+
+<body>
+    <!--start the page head-->
+    <header>
+        <span>PC Paradise</span>
+    </header>
+
+    <!--start the page navigation-->
+   <!--start the page navigation-->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pcparts.html">PC Parts</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li class="active"><a href="survey.html">Hardware Survey</a></li>
+        </ul>
+    </nav>
+    <!--start the main content-->
+    <main>
+        <h1>Hardware Survey</h1>
+
+        <form method="get" class="myform" action="thanks.html">
+
+            <fieldset>
+                <legend>Participant Information</legend>
+                <label>First Name*<input type="text" name="fname" required></label>
+                <label>Last Name*<input type="text" name="lname" required></label>
+                <label>Email Address*<input type="email" name="email" required placeholder="user@example.com"></label>
+                <label>Phone Number*<input type="tel" name="phone" required placeholder="801-555-1234"></label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Primary System Type</legend>
+                <label><input type="radio" name="system" value="custom">Custom Desktop PC</label>
+                <label><input type="radio" name="system" value="prebuilt">Prebuilt Desktop PC</label>
+                <label><input type="radio" name="system" value="laptop">Gaming or Workstation Laptop</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Current Hardware Profile</legend>
+                <label><input type="checkbox" name="dedicated_gpu" value="chosen"> Dedicated Graphics Card (GPU)</label>
+                <label><input type="checkbox" name="nvme_ssd" value="chosen"> Solid State Drive (SSD)</label>
+                 <label><input type="checkbox" name="nvme_ssd" value="chosen"> Hard Disk Drive (HDD)</label>
+                <label><input type="checkbox" name="liquid_cooling" value="chosen"> All-In-One Liquid Cooler</label>
+                <label><input type="checkbox" name="air cooling" value="chosen"> Air Cooler</label>
+                <label><input type="checkbox" name="dual_monitors" value="chosen"> Multi-Monitor Setup</label>
+
+                <label>System RAM Capacity
+                    <select name="ram">
+                        <option value="none">Please Select</option>
+                        <option value="8gb">8 GB or Less</option>
+                        <option value="16gb">16 GB</option>
+                        <option value="32gb">32 GB</option>
+                        <option value="64gb">64 GB or More</option>
+                    </select>
+                </label>
+            </fieldset>
+
+            <label>Additional Hardware Specs or Notes
+                <textarea name="comments"></textarea>
+            </label>
+
+            <input type="submit" value="Submit Hardware Survey">
+        </form>
+    </main>
+
+    <!--start the page footer-->
+    <footer>
+        <p>&copy;2026 &bull; Kaden Callahan &bull; Web Essentials</p>
+    </footer>
+</body>
+
+</html>
