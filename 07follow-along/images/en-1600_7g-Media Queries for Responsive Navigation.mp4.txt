@@ -1,0 +1,166 @@
+Hello and
+welcome to class. We are going to use media
+queries to implement a small screen stack
+navigation combined with a horizontal
+widescreen navigation. This is a little
+bit tricky. So I'm going to
+go really slow to make sure that
+you understand exactly what's going on. Enter styles.css. If we scroll down here,
+we can see somewhere around line 30, we
+have navigation stuff. that was already part
+of this start file. I'm going to change
+that to small screen navigation and then
+below it I'll put a section for large
+screen navigation. We're going to
+start with at media. Then we're going
+to put only screen. So that refers to
+only computer screens, not printed stuff,
+just screens. And then we're going
+to have a second condition. So we're
+going to and and then we'll do an
+open and close curly. Now the condition
+for this first one is a max width,
+and then a number. And I'm just
+going to make up a breakpoint, say 600px.
+That's somewhere wider than your standard
+phone. Now this closing curly
+matches this opening, but it's going to
+look a little weird. So I'm going to add
+a comment so that we don't forget what
+that curly is for. And I'm going to say
+end small screens. So between 31 and
+35, we're going to have some rules that
+apply when the browser width is between 0
+up to 600 pixels. Now, let's take
+this media query. Let's copy it. Let's
+move it down here. And this time, we're
+going to begin. So this will be a
+minimum width, and it's going to begin
+right after 600, which, as you
+guessed it, is 601. So this one's 0 to 600. This one's 600 to
+infinity and beyond. So this is AND of large. Now we've already
+put a lot of work into a horizontal
+navigation, which is for large
+screens. In my case, it begins here
+with the nav tag. and if we scroll
+down, we can see it ends with the nav
+hover. So I'm going to shift, select
+all of those rules. I'll do edit, cut, and I'll paste
+them between the media query and
+the end, like so. Notice that they're
+indented, and the large screen
+navigation is now done. So we'll save that. Notice that our menu
+is now messed up. If we go to wider
+than 601, the menu looks
+absolutely gorgeous. If we go narrower
+than 601, it's broken. Why?
+Because there are no rules for a
+small screen yet. So now we get to work on stacked menu items. Well, the first
+thing we want to talk to is the nav
+unordered list. I'll set the margin
+to zero, because remember it comes
+with default margin. It also comes with
+default padding, so I'll set both
+of those to zero. The next thing
+we're going to talk to is the
+nav anchors. Well, what do we want to do with the actual links? Well, links by
+default are inline. We want these to
+be block elements. So let's display
+them as blocks. And while we're there, let's do text
+align center. If we come over here and inspect these items, and we mouse over
+the list item anchor, we can see that
+it's 19 pixels tall. Well, that's not
+tall enough for a touchscreen
+with your finger. Apple recommends at
+least 44 pixels in height for touch elements.
+Google recommends 48. Well, 19 isn't
+going to cut it. So what we need to do
+is add some padding, which makes the
+touch area bigger. And I've already
+messed around with this, so
+I know that 0.8 rem is going to
+be pretty close. So if we come back
+over here, we can see that it's now 44.59,
+which is absolutely perfect as far as
+a touchable item. Now these are
+still purple links. So let's set the color
+to something else. I'm going to use a color from my color scheme. So the brown
+is now matching the brown I
+used for my H1. I also don't
+really like the underline so that's
+the text decoration and I'll just
+set that to none. There we go. Now you and I know
+that these are links but we could do more
+to make that more visible and let's
+do that by adding a border and let's do
+just a bottom border. It'll be solid. It'll be one pixel
+and And let's make it a really light
+gray. Something like EEE. There we go. So
+that's very subtle. You can click
+and these links all take us
+back and forth. Now, at this point,
+we are missing wayfinding. So
+let's come down here above the closing
+end of our media query. It's got
+to be inside that. Talk to the nav.activeA. Now, why is it we're
+doing it that way? If we come to our
+index, we can see that there's a
+nav tag, which has a child list item
+with a class of active which has
+a child of anchor. So we have a parent child grandchild
+relationship here. So let's start
+by setting the background color
+and we use the same color brown that
+we used up here. Well that didn't work because it disappeared. So we're going
+to simply do a text color
+and use white. Now that doesn't look
+bad, but whenever I do reverse
+colors like this, I tend to use a
+heavier font weight. So let's come back
+to our index. Let's scroll up to the
+top and we can see that we loaded
+a Google font family LATO with a 300
+and a 700 weight. So let's come back
+to our nav A and set the font-weight and
+use that 700 number. And now it looks a
+little bit better. So now as we go between
+each of those, we've got a very nice small
+screen navigation. Now, there's one more
+thing that's fun. We can do a
+text-transform, and let's do uppercase. There. Now, everything
+is uppercase automatically, regardless of how you typed
+it in the HTML. Now, just for fun,
+let's come down here in our active
+state. We've got a background color
+that's solid. We've got a color
+that's white. let's add a background
+image and this is going to be a little bit
+weird but it's actually a linear gradient and
+we're going to change our color to bottom
+so the color is going to go from the top to
+the bottom so it's at a comma it's at our
+first color comma and our second color so now
+we've got kind of a rounded look for the
+active button. So we've gone from the brown to
+a darker version of the brown. So that's what
+you can get with a background image using
+a linear gradient. So let's look at this thing
+from the beginning. Wide screens, navigation left to right. Small screens, navigation top to bottom. Now the beautiful
+thing about this is we, by changing
+two numbers, can change where we
+have our breakpoint. So currently
+our iPad has a horizontal navigation.
+Well we can see that our iPad is
+768 pixels wide. Let's say that
+for some reason we wanted our tablet
+to have a stacked navigation. So
+we need to make our breakpoint
+higher than 768. So let's change it to maximum width of 800 and then we must start the horizontal
+navigation at 801. So now our tablet has
+stacked navigation and when we go wider
+than a tablet then our desktop has
+horizontal navigation. So you can play around
+with these two values for max width and min
+width and move the place where it breaks
+from one kind of navigation to another
+kind of navigation.

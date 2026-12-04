@@ -1,0 +1,108 @@
+Hello and welcome
+back. We are making great progress
+with this module. We're now going to
+add a hero image to the index page or the
+box bake craft page. In your unit 7 start
+folder, you have an image of Angelo working
+in his bake shop. It's got a very funny
+name. It's a JPEG file and it's 401 kilobytes.
+We're going to use this as our hero image,
+and I'm going to do it incorrectly and
+then show you how to do it correctly so that
+you can understand the process that you
+need to go through and why you're doing things
+that you're doing. Let's start by
+renaming this hero, and we will move it into
+the images folder. let's come back to our
+index page and right here inside the main
+tag under the h1 we'll type img tab and
+now we're ready for a source and an alt so
+the source is images and hero the alt
+tag is Angelo at the counter we also need
+a width and a height. Now I'm going
+to leave those empty for just a moment. Let's take a look at
+what we've got so far. Here we can see the top left corner of the image. You can just barely
+see cupcakes. If we make it wider,
+we can see our header, our navigation. We
+can see that our page ends right here.
+And this image goes off to the right
+and just keeps going and going and going
+and going. It's way, way too big. Let's
+also inspect this page. Let's take a look
+at the Network tab. Right click and
+choose Empty Cache and Hard Reload.
+And here you can see all kinds of
+junk showing up in my Network tab.
+That's because I am testing this with
+several different plugins installed
+in my web browser so for this next part
+of the assignment i need you to copy
+this url which is a local one open a
+new incognito window and paste it and
+that will disable all of those we
+can now go back to the network tab we
+can now empty cache and hard reload
+and And we can see that our page is
+currently 463 kilobytes. So I'm going to
+write that down. And we'll come back
+to it at the end. Well, how wide
+should this image be? If we go back to our CSS and we look
+at the bottom, remember we limited
+the total page width to 64 RAM, which is
+1024 pixels. So never ever will this image
+be larger than 1024. So let's open the hero
+image in Photoshop. Let's go to
+image, image size. Set it to 1024. Notice that my
+height is 683. I'm going to
+write that down. Let's click OK. And now let's do
+File, Save As, and change it from a
+JPEG to a WebP. We'll put it back in
+the Images folder. Let's do a quality
+of somewhere in medium, maybe a little
+higher. Click OK. And we are done
+with Photoshop. Let's go back
+to our Index. we'll change this to
+web P to load the other image and you can
+see it's immediately looking better so now
+we can see that our image is roughly the
+same width as our page now it's a little bit
+wider here because we have margin so let's
+jump back to our HTML we're going to fill in
+our width 1024 we're going to fill in our
+height 683 and we're going to add a class
+and it can be anywhere in here we can put at
+the end class equals hero now we can go to
+our styles and up here I've got all my main
+stuff I'm going to talk to the dot hero
+and let's start by setting the width to
+100%. Now look at that. We have the same space
+on the left and right and as we shrink the
+page, we still have the same margin on
+the left and right. But look at poor
+Angelo. He's getting smushed. Now the reason
+I did this is because I get so many students
+turning in stuff like this and
+squashing their images that I wanted you to
+see it so that you know never to do this
+again we need to come back to our hero we
+need to add a height and it's automatically
+calculated based on the ratios in our
+height and width in the image tag let me
+just work out okay there we go so here's
+Angelo at small notice how that image
+scales beautifully as our page gets
+wider he's not distorted it's crisp
+and now let's inspect this page, go to
+the network tab, clear the cache and
+reload, and look at that. We are
+down to 96 from 463. That's like 20% of
+the original. That's an 80% savings by
+using a correct image size and by using a
+WebP image format. If we look at this on a tablet, it looks amazing. And if we look
+at it on a phone, it also looks
+amazing. If we open up our File
+Explorer images, we still have that
+massive hero image with the JPEG file extension,
+we don't need that. So let's go
+ahead and delete that from our project. And now we're
+just left with the one that we're using. Thank you.

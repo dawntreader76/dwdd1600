@@ -1,0 +1,56 @@
+Here are some of the most common mistakes
+made in Unit 7. Missing a curly
+brace on a media query. That's going
+to be a disaster. Missing the height
+on an image. And finally, loading an image that's way, way, way too big. One of the problems
+that we run into is when
+students forget this closing curly for
+the media query. Now, I'm going to
+demonstrate the problem that comes
+with big screens. Here I've got my
+media query. There's the minimum width.
+It opens right here. Sometimes students will forget that one
+right there. With that one
+gone, one curly. Just one curly.
+Watch what happens. My navigation looks good, but the image
+is whacked off. The text is touching
+the left side of the screen. When
+I go to my other pages, the images are
+no longer stacked. They're off the page. Everything's just
+all messed up. So the entire site
+can be decimated by the simple failing
+of one curly mark. That's problem
+number one. Another problem we see
+a lot is in the hero image, failing to put
+the height to auto. So if we delete that, save it, take
+a look at it, the hero image you
+can see is distorted. And that's because we forgot to set the height. The last problem we
+see is really, really common, but you can't
+really see it from the front. Let me
+demonstrate the problem. Here on the
+desktop, I have a hero image that's
+called Hero 2. This image is the
+original one, and it has not been resized.
+Notice it's 2508 by 1672. I'm going
+to write that down. Sometimes we'll get
+students who will have a really big image.
+They don't want to or they forget to
+scale it. They'll go ahead and use it in
+their images folder. Now keep track. This
+is the correct one. This is the incorrect
+one. let's go to our index page and
+instead of putting the numbers of the correct
+one let's use hero 2 and let's use the massive numbers of 2508 by 1672 now watch what happens hit refresh it looks fine I scale the page the image scales just fine. Visually, I can't
+see anything wrong with that. It's not
+until I inspect. If I open my page
+up so the image maxes out, I can
+see the image is displayed at 982
+by 655. However, its intrinsic or real value is 2508 by 1672. So those numbers
+need to be much, much closer to each other.
+So let's go back. Let's undo the changes
+that we made. Let's go back to our regular
+hero image. Save it. Hit refresh. Inspect. Mouse over. Now you can see
+that I'm displaying 982 and my source
+image is 1024. Difference is about
+40 pixels. Not a problem. That's close
+enough to perfect. Network tag. We're at 166.

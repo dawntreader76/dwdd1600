@@ -1,0 +1,59 @@
+Hello and welcome
+back. In this video, we're
+going to focus on drop shadows and
+hover states. So we currently
+have a pie gallery and a
+sweet roll gallery. And what we want to do
+is add a drop shadow. So let's go into our
+Angelo Gallery image. And let's start by adding a box dash shadow. Now it takes four values. The first value is the
+offset horizontally. So if I did 6 pixels, it should kick it
+to the right. The next value
+is the vertical. So if I did another 6 pixels, it
+should go down. And then we have
+an amount of blur. I'm going
+to start with 0. And then we have a
+color. So to make it really obvious, I'm
+going to do red. so here you can see a drop
+shadow that's down six to the right six very
+very sharp and ugly red well if we set the
+horizontal and the vertical to zero and change
+the blur to 10 pixels then we get this
+look which is kind of a glow
+from behind now red doesn't
+really work for me So I could do black That's a little
+bit better Well what would
+be cool Is if we could make this
+appear on mouse over So let's take this
+reference To the image Copy it and paste it And then let's
+talk to the hover state So it's
+a pseudo class colon hover So
+when you mouse over let's show the
+box shadow then. So you can see
+that there's no box shadow but
+on mouse hover it's popping
+in. Looks great. Now black is
+pretty intense. We can do a
+color called RGB and then we add an A
+which is alpha which stands for the
+transparency of the color. Now, we need to
+give it an R, G, and a B. So if you want
+black, it's 0 red, 0 green, 0 blue. And then we can
+go, say, 0.5. That would be
+50% see-through. So now that's a
+little bit lighter. If we did, say, 20%,
+not even sure you'll be able to see it.
+Yeah, it just barely, barely shows up. So
+depending on how subtle you want, you can
+tweak that alpha value and create a nice
+drop shadow on hover. Now there's something
+else cool we can do. We could do a
+border, radius, and let's try 5 pixels. See what that does?
+So you've got a nice little round corner,
+and on mouse hover, your box shadow is
+rounded as well. So that's another
+effect that you can add to kind of make
+your work stand apart from someone
+else's. And because we've assigned it to
+the image gallery, it's going to work
+for both the pie gallery and the
+sweet roll gallery.
